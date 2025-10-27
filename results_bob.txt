@@ -1,0 +1,12 @@
+1) Відкритий ключ підпису Bob (PEM):
+-----BEGIN PUBLIC KEY-----
+MFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAE7mehYOrGWrbeZeGwIskpW+FtfzKcE48S
+2gFaDo8K6SybbbTSvEto/PJ5BwIXEEOgQc40oWQvyaGVdetqBKzgSA==
+-----END PUBLIC KEY-----
+
+
+2) Відкритий ключ ECDH (Y) [hex]:
+d5b1585ac730eb7bb0e91017e4d8180892a9832847ffc9c48eb7035547890004
+
+3) Підпис Y [hex]:
+3045022038fc68659b6b9a567cfcd545659f66365f9e9ce6587617b0f2c7bfcad9c916b2022100ebe3c7ad8794e5410a8a579cb80690b865fbb1f5aaf4bfdbe70a95cc9a10fa1b
